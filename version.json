@@ -1,5 +1,6 @@
 {
   "latest_version": "1.0.0",
-  "download_url": "",
-  "changelog": ""
+  "download_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.0.0/StyleMix.exe",
+  "changelog": "Rilis publik pertama StyleMix dengan pembaruan online otomatis.\n\nFitur utama:\n- Merapikan mix style Yamaha mengikuti style acuan (volume, pan, reverb, chorus, efek, velocity, EQ bass/treble per voice).\n- Rapikan banyak style sekaligus dalam satu folder dan atur channel di folder.\n- Volume dan EQ per channel atau per voice, EQ global 5 pita, ganti voice, transposisi nada.\n- Groove: quantize (1/4 sampai 1/32t), velocity (tambah, persen, ratakan), durasi.\n- Note Editor: putar/jeda, navigasi ketukan dan birama, ubah pitch/velocity/durasi/waktu, hapus nada, tandai banyak nada (Ctrl+Spasi), tandai semua nada dengan nama yang sama, slide semua yang ditandai, quantize pilihan, velocity massal.\n- Creator: Assembly (salin satu part atau semua channel), Parameter SFF (NTR/NTT/RTR/root/high key/batas nada), BASIC (tempo dan birama), Panjang Bagian (bar; boleh lebih dari 32 bar; isi kosong/ulang/gandakan).\n- Pembaruan online otomatis: menu Bantuan -> Periksa Pembaruan Online..., atau cek otomatis sekali sehari saat aplikasi dibuka.\n- Panduan lengkap CARA-PAKAI.txt disertakan di dalam paket ZIP.",
+  "sha256": "988d7a062cffa176a62dd3819b98453b1eacd0d85dd206e47e7913c8b52de5c4"
 }
