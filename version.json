@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.1.0",
-  "download_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.0/StyleMix.exe",
-  "panduan_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.0/CARA-PAKAI.txt",
-  "changelog": "Fitur baru di StyleMix 1.1.0:\n\n- Note Editor: Tambah nada baru (step record) ke channel terpilih. Nada bentrok (nama sama di channel sama dengan waktu beririsan) ditolak dengan pesan jelas.\n- Note Editor: Velocity relatif tambah/kurang untuk nada yang ditandai (mis. semua B5 +10 atau -5).\n- Undo (Ctrl+Z): Note Editor hingga 20 langkah, dialog Groove hingga 10 langkah. Mengembalikan keadaan persis sebelumnya; tanda nada dilepas setelah undo.\n- Ekspor bagian (atau satu channel) ke berkas MIDI standar (format 0) lewat tombol Ekspor MIDI di Note Editor, atau perintah ekspor.\n- Creator: dialog Bagian (Ctrl+H) berisi tiga aksi: salin bagian utuh dari style lain (panjang bagian menyesuaikan dan bagian sesudahnya ikut bergeser, part/CASM ikut), kosongkan bagian, dan hapus satu part.\n- Groove: Swing 50-75 persen untuk quantize; laporan menyebut swing bila bukan 50.\n- BASIC: semua titik tempo dan birama di tengah lagu dibaca; Terapkan menyamakan semuanya, jendela menyebut jumlah titiknya.\n- Baris perintah baru: bagian (salin utuh/kosongkan/hapus part), ekspor ke MIDI, groove --swing.\n- Panduan CARA-PAKAI.txt diperbarui untuk semua fitur di atas dan ikut terpasang otomatis saat pembaruan online.",
-  "sha256": "5d9feff11e613f4f2a2e153c96dad2fc2f9c71ea37edd84dc03aeb1791f66569"
+  "latest_version": "1.1.1",
+  "download_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.1/StyleMix.exe",
+  "panduan_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.1/CARA-PAKAI.txt",
+  "changelog": "Perbaikan dan pelengkapan panduan StyleMix 1.1.1.\n\n- Panduan CARA-PAKAI.txt dilengkapi: daftar pintasan menambahkan Ctrl+H (Bagian: Salin Utuh / Kosongkan / Hapus Part).\n- Ringkasan kemampuan di awal panduan kini menyebut tambah nada baru, tandai banyak nada, undo, ekspor MIDI, swing, salin/kosongkan/hapus bagian, dan BASIC banyak titik tempo.\n- Batasan yang jujur diperbarui: menambah nada baru sudah ada (manual di Note Editor), yang belum tinggal Drum Setup, OTS, pemilihan DSP insertion, dan rekam langsung dari keyboard.\n- Teks bantuan F1 di aplikasi ikut diperbarui (menyebut Ctrl+H, tambah nada, undo, ekspor MIDI, swing).\n- Tidak ada perubahan pada cara kerja fitur pengolahan style.",
+  "sha256": "a3a7ef63e7d3d1e9669799f45330b5ef8020bdcb0b5cf93e4a9a5d4cf266f204"
 }
