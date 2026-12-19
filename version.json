@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.0.1",
-  "download_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.0.1/StyleMix.exe",
-  "panduan_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.0.1/CARA-PAKAI.txt",
-  "changelog": "Panduan CARA-PAKAI.txt kini ikut diperbarui otomatis saat pembaruan online dipasang.\n\n- Setiap rilis menyertakan berkas CARA-PAKAI.txt terbaru sebagai aset terpisah di halaman rilis.\n- Saat menekan Unduh dan Pasang (atau menjalankan update --pasang), StyleMix mengunduh StyleMix.exe baru dan panduan CARA-PAKAI.txt terbaru ke folder aplikasi. Panduan ditulis ke berkas sementara lalu diganti sekaligus, jadi panduan lama tidak pernah rusak.\n- Kalau panduan gagal diunduh, pembaruan exe tetap dipasang dan kegagalan panduan dilaporkan.\n- Paket StyleMix-Windows.zip tetap berisi StyleMix.exe + CARA-PAKAI.txt versi terbaru.\n- Tidak ada perubahan lain pada fitur pengolahan style.",
-  "sha256": "c708a00f2152fd94b476e9eee4b2123b06e5626d3ae727fa01024bde79ff283e"
+  "latest_version": "1.1.0",
+  "download_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.0/StyleMix.exe",
+  "panduan_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.0/CARA-PAKAI.txt",
+  "changelog": "Fitur baru di StyleMix 1.1.0:\n\n- Note Editor: Tambah nada baru (step record) ke channel terpilih. Nada bentrok (nama sama di channel sama dengan waktu beririsan) ditolak dengan pesan jelas.\n- Note Editor: Velocity relatif tambah/kurang untuk nada yang ditandai (mis. semua B5 +10 atau -5).\n- Undo (Ctrl+Z): Note Editor hingga 20 langkah, dialog Groove hingga 10 langkah. Mengembalikan keadaan persis sebelumnya; tanda nada dilepas setelah undo.\n- Ekspor bagian (atau satu channel) ke berkas MIDI standar (format 0) lewat tombol Ekspor MIDI di Note Editor, atau perintah ekspor.\n- Creator: dialog Bagian (Ctrl+H) berisi tiga aksi: salin bagian utuh dari style lain (panjang bagian menyesuaikan dan bagian sesudahnya ikut bergeser, part/CASM ikut), kosongkan bagian, dan hapus satu part.\n- Groove: Swing 50-75 persen untuk quantize; laporan menyebut swing bila bukan 50.\n- BASIC: semua titik tempo dan birama di tengah lagu dibaca; Terapkan menyamakan semuanya, jendela menyebut jumlah titiknya.\n- Baris perintah baru: bagian (salin utuh/kosongkan/hapus part), ekspor ke MIDI, groove --swing.\n- Panduan CARA-PAKAI.txt diperbarui untuk semua fitur di atas dan ikut terpasang otomatis saat pembaruan online.",
+  "sha256": "5d9feff11e613f4f2a2e153c96dad2fc2f9c71ea37edd84dc03aeb1791f66569"
 }
