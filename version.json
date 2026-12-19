@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.1.2",
-  "download_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.2/StyleMix.exe",
-  "panduan_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.2/CARA-PAKAI.txt",
-  "changelog": "Perbaikan pemeriksaan berkas (validator) di StyleMix 1.1.2.\n\n- Validator tidak lagi menganggap note-off yang dikodekan sebagai note-on velocity 0 (status 0x90 dengan velocity 0) sebagai \"data part tanpa entri CASM\". Note-off seperti itu lazim di style Yamaha dan berada di tick batas bagian.\n- Efeknya: peringatan palsu \"data di channel X tidak punya entri CASM\" hilang pada style yang memang benar (termasuk style keyboard asli), dan hasil salin bagian utuh tidak lagi memunculkan peringatan baru yang sebenarnya false positive.\n- Tidak ada perubahan pada data nada, CASM, atau fitur lain.",
-  "sha256": "499cc2cd56b56360c0d409763a74c4e1acd7f9a53b6107aecf3d48b8ef98d96f"
+  "latest_version": "1.1.3",
+  "download_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.3/StyleMix.exe",
+  "panduan_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.3/CARA-PAKAI.txt",
+  "changelog": "Perbaikan keutuhan nada di batas bagian (StyleMix 1.1.3).\n\n- Saat salin bagian utuh, kosongkan bagian, hapus satu part, atau salin part (Assembly): note-off milik nada dari bagian sebelumnya yang berakhir tepat di atau melewati batas awal bagian tidak lagi ikut terhapus. Sebelumnya nada seperti itu bisa kehilangan note-off sehingga tidak terbaca lagi; sekarang jumlah nada tetap utuh.\n- Validator berkas: note-off yang dikodekan sebagai note-on velocity 0 tidak lagi dianggap data part tanpa entri CASM, sehingga peringatan palsu hilang.\n- Diuji pada style keyboard asli (Siapa Di Hatimu): salin utuh ke Main B menghasilkan total nada 4759 -> 4983 (250 nada Main B diganti 474 nada sumber), Main A dan Main C tidak berubah, validate tanpa masalah. Kosongkan Main B: 4509 nada (tepat 4759 - 250). Hapus part Bass di Main A: 4729 nada (30 nada Bass hilang), bagian lain utuh.\n- Semua fitur lain tidak berubah.",
+  "sha256": "ad1d555732702c8273f1b4d527c5a76f2066042ae7610cbea64723ce704de6f2"
 }
