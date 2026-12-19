@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.1.1",
-  "download_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.1/StyleMix.exe",
-  "panduan_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.1/CARA-PAKAI.txt",
-  "changelog": "Perbaikan dan pelengkapan panduan StyleMix 1.1.1.\n\n- Panduan CARA-PAKAI.txt dilengkapi: daftar pintasan menambahkan Ctrl+H (Bagian: Salin Utuh / Kosongkan / Hapus Part).\n- Ringkasan kemampuan di awal panduan kini menyebut tambah nada baru, tandai banyak nada, undo, ekspor MIDI, swing, salin/kosongkan/hapus bagian, dan BASIC banyak titik tempo.\n- Batasan yang jujur diperbarui: menambah nada baru sudah ada (manual di Note Editor), yang belum tinggal Drum Setup, OTS, pemilihan DSP insertion, dan rekam langsung dari keyboard.\n- Teks bantuan F1 di aplikasi ikut diperbarui (menyebut Ctrl+H, tambah nada, undo, ekspor MIDI, swing).\n- Tidak ada perubahan pada cara kerja fitur pengolahan style.",
-  "sha256": "a3a7ef63e7d3d1e9669799f45330b5ef8020bdcb0b5cf93e4a9a5d4cf266f204"
+  "latest_version": "1.1.2",
+  "download_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.2/StyleMix.exe",
+  "panduan_url": "https://github.com/saidmusisi/stylemix/releases/download/v1.1.2/CARA-PAKAI.txt",
+  "changelog": "Perbaikan pemeriksaan berkas (validator) di StyleMix 1.1.2.\n\n- Validator tidak lagi menganggap note-off yang dikodekan sebagai note-on velocity 0 (status 0x90 dengan velocity 0) sebagai \"data part tanpa entri CASM\". Note-off seperti itu lazim di style Yamaha dan berada di tick batas bagian.\n- Efeknya: peringatan palsu \"data di channel X tidak punya entri CASM\" hilang pada style yang memang benar (termasuk style keyboard asli), dan hasil salin bagian utuh tidak lagi memunculkan peringatan baru yang sebenarnya false positive.\n- Tidak ada perubahan pada data nada, CASM, atau fitur lain.",
+  "sha256": "499cc2cd56b56360c0d409763a74c4e1acd7f9a53b6107aecf3d48b8ef98d96f"
 }
